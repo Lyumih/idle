@@ -1,6 +1,6 @@
 {
   "name": "idle_app",
-  "version": "0.0.20261231150939",
+  "version": "0.0.20270101154052",
   "exports": {
     "node": {
       "import": "./node.mjs",
